@@ -1,0 +1,6 @@
+# Python packages baked into the agent container image.
+# Add your project's dependencies here.
+# These are installed at image-build time via pip3 --break-system-packages.
+
+playwright
+requests
